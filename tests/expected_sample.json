@@ -1,0 +1,9 @@
+{
+  "q1": { "free_pct": 0.0, "paid_pct": 0.0 },
+  "q2": { "max_count": 0, "years": [] },
+  "q3": {
+    "windows": { "free": 0, "total": 0, "ratio_pct": 0.0 },
+    "mac":     { "free": 0, "total": 0, "ratio_pct": 0.0 },
+    "linux":   { "free": 0, "total": 0, "ratio_pct": 0.0 }
+  }
+}
